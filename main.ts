@@ -1,8 +1,13 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Alexander
+ * Created on: Oct 2025
+ * This program plays rock paper scoriors
 */
 
-basic.showString('Hello, World!')
+// variable
+let randomNumber number = 0
+
+input.onGesture(Gesture.Shake, function() {
+    
+})
