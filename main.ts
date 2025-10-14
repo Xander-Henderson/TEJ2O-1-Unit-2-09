@@ -17,21 +17,28 @@ basic.showIcon(IconNames.Happy)
 input.onGesture(Gesture.Shake, function() {
     randomNumber = randint(0, 2)
     basic.clearScreen()
+
+    // shows paper
     if (randomNumber == 0) {
         basic.showIcon(IconNames.Square)
         pause(1000)
         basic.clearScreen()
     }
+
+    // shows rock
     if (randomNumber == 1) {
         basic.showIcon(IconNames.SmallSquare)
         pause(1000)
         basic.clearScreen()
     }
+
+    // shows scissors
     if (randomNumber == 2) {
         basic.showIcon(IconNames.Scissors)
         pause(1000)
         basic.clearScreen()
     }
+
     basic.showIcon(IconNames.Happy)
 })
 
