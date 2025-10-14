@@ -11,6 +11,7 @@ let score: number = 0
 
 // setup
 basic.clearScreen()
+basic.showIcon(IconNames.Happy)
 
 // show rock, paper, or scissors
 input.onGesture(Gesture.Shake, function() {
@@ -42,7 +43,7 @@ input.onButtonPressed(Button.A, function() {
 
 // shows score
 input.onButtonPressed(Button.B, function () {
-    basic.showNumber(score)
+    basic.showString('Score: ' + (score).toString() )
     pause(1000)
     basic.clearScreen()
 })
