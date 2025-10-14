@@ -16,6 +16,7 @@ basic.showIcon(IconNames.Happy)
 // show rock, paper, or scissors
 input.onGesture(Gesture.Shake, function() {
     randomNumber = randint(0, 2)
+    basic.clearScreen()
     if (randomNumber == 0) {
         basic.showIcon(IconNames.Square)
         pause(1000)
@@ -31,19 +32,24 @@ input.onGesture(Gesture.Shake, function() {
         pause(1000)
         basic.clearScreen()
     }
+    basic.showIcon(IconNames.Happy)
 })
 
 // adds one to the score
 input.onButtonPressed(Button.A, function() {
     score = score + 1
+    basic.clearScreen()
     basic.showIcon(IconNames.Yes)
     pause(500)
     basic.clearScreen()
+    basic.showIcon(IconNames.Happy)
 })
 
 // shows score
 input.onButtonPressed(Button.B, function () {
+    basic.clearScreen()
     basic.showString('Score: ' + (score).toString() )
     pause(1000)
     basic.clearScreen()
+    basic.showIcon(IconNames.Happy)
 })
